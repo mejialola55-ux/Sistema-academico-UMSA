@@ -1,6 +1,6 @@
 const materias = {
 
-    "Calculo I": {
+    "Calculo II": {
         notaFinal: 53,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 42 },
@@ -14,7 +14,7 @@ const materias = {
         ]
     },
 
-    "Algebra": {
+    "Algebra Lineal": {
         notaFinal: 52,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 40 },
@@ -28,7 +28,7 @@ const materias = {
         ]
     },
 
-    "Fisica basica": {
+    "Probabilidad y Estadistica": {
         notaFinal: 56,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 50 },
@@ -42,7 +42,7 @@ const materias = {
         ]
     },
 
-    "Lab.Fisica Basica I": {
+    "Metodos Numericos y Diseño de Algoritmos I": {
         notaFinal: 56,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 49 },
@@ -56,7 +56,7 @@ const materias = {
         ]
     },
 
-    "Dibujo Mecanico": {
+    "Fisica Basica II": {
         notaFinal: 57,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 52 },
@@ -70,7 +70,7 @@ const materias = {
         ]
     },
 
-    "QUIMICA GENERAL": {
+    "Lab.Fisica Basica II": {
         notaFinal: 51,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 40 },
@@ -84,7 +84,7 @@ const materias = {
         ]
     },
 
-    "Lab.Quimica General": {
+    "Mecanicatecnica I": {
         notaFinal: 53,
         notas: [
             { tipo: "Parcial", numero: 1, calificacion: 44 },
